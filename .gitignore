@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.local
+.env*
+.DS_Store
+*.log
+.vscode/
+.idea/
+ai-chats/
+review/
+*.jsonl

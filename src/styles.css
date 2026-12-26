@@ -107,7 +107,7 @@ h1 span { color: var(--brand) }
 .field.has-error { border-color: #be4040 }
 .gutter, textarea { height: calc(var(--line) * 8 + 28px); padding-block: 14px; line-height: var(--line); font-family: var(--mono) }
 .gutter {
-  background: var(--soft); text-align: right; font-size: 13px; color: #74808e;
+  background: var(--soft); text-align: right; font-size: 13px; color: var(--muted);
   border-right: 1px solid #e9edf1; user-select: none; overflow: hidden;
 }
 .gutter span { display: block; padding-right: 12px; color: var(--text) }
@@ -118,7 +118,7 @@ textarea {
   display: block; font-size: 16px; letter-spacing: .01em; background: white;
   caret-color: var(--purple); font-variant-ligatures: none; tab-size: 2;
 }
-textarea::placeholder { font-family: Geist, sans-serif; color: #76818f; letter-spacing: 0 }
+textarea::placeholder { font-family: Geist, sans-serif; color: #687586; letter-spacing: 0 }
 textarea::selection { color: #3a1743; background: #eac7f3 }
 .editor-toolbar { grid-column: 1/-1; padding: 12px 14px 12px 18px; border-top: 1px solid var(--line-color); font-size: 13px; color: var(--muted) }
 .updating::before { background: #26946a; margin-right: 6px; vertical-align: middle }

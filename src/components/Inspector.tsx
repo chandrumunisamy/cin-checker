@@ -68,8 +68,10 @@ export function Inspector({ row, jump, problems }: {
       {next && next !== row && <button className="text-action next-issue" onClick={() => jump(next)}>
         Next issue <Icon name="right" /></button>}
     </div>
-    {!row.details && <button className="problem-id" onClick={() => jump(row)}
-      aria-label={'Select issue on line ' + row.line}><MarkedIdentifier row={row} /></button>}
+    {!row.details && <button className="problem-id" onClick={() => jump(row)}>
+      <MarkedIdentifier row={row} />
+      <span className="sr-only"> Select issue on line {row.line}</span>
+    </button>}
     {row.issues.length > 0 && <div className="issues">
       {row.issues.map((issue, index) => <button key={index} className={issue.level}
         onClick={() => jump(row, index)}>

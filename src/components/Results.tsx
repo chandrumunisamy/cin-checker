@@ -19,9 +19,9 @@ function Row({ row, jump, selected }: { row: Result, jump: Jump, selected: boole
   }}>
     <td className="number"><span>Line </span>{row.line}</td>
     <td className="result-id">
-      <button onClick={() => jump(row)}
-        aria-label={'Edit line ' + row.line + ', ' + statusText[row.status] + '. ' + (message ?? '')}>
+      <button onClick={() => jump(row)}>
         <MarkedIdentifier row={row} />
+        <span className="sr-only"> Edit line {row.line}, {statusText[row.status]}</span>
       </button>
       {row.duplicateOf && <small>Duplicate of line {row.duplicateOf}</small>}
     </td>
@@ -37,7 +37,7 @@ function Row({ row, jump, selected }: { row: Result, jump: Jump, selected: boole
       {row.kind === 'LLPIN' && <td className="mobile-llp">LLP · Listing doesn’t apply. Look up state and year on FileSure.</td>}
     </>}
     <td className="row-actions">
-      {message && <button className="edit" onClick={() => jump(row)} aria-label={'Fix line ' + row.line}>
+      {message && <button className="edit" onClick={() => jump(row)} aria-label={'Edit issue on line ' + row.line}>
         <Icon name="edit" /><span>Edit</span>
       </button>}
       <Profile row={row} compact />

@@ -31,7 +31,8 @@ export function Profile({ row, compact = false }: { row: Result, compact?: boole
   if (!url) return null
   return <a className={compact ? 'compact-profile' : 'profile'} href={url}
     target="_blank" rel="noopener noreferrer" title={'Look up ' + row.id + ' on FileSure'}
-    aria-label={'Look up line ' + row.line + ' on FileSure (new tab)'}>
+    aria-label={compact ? 'Look up line ' + row.line + ' on FileSure (new tab)'
+      : 'View on FileSure, line ' + row.line + ' (new tab)'}>
     {compact ? <span>FileSure</span> : 'View on FileSure'}<Icon name="external" />
   </a>
 }
